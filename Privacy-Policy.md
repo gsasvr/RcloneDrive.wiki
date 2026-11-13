@@ -221,5 +221,5 @@
 <h2>Contact Us</h2>
 <p>If You have any questions about this Privacy Policy, You can contact Us:</p>
 <ul>
-<li>By visiting this page on Our Website: <a href="https://github.com/gsasvr/RcloneDrive/contact.html" rel="external nofollow noopener" target="_blank">https://github.com/gsasvr/RcloneDrive/contact.html</a></li>
+<li>By visiting this page on Our Website: <a href="https://github.com/gsasvr/RcloneDrive/contact.html" rel="external nofollow noopener" target="_blank">https://github.com/gsasvr/RcloneDrive/Contact.html</a></li>
 </ul>
